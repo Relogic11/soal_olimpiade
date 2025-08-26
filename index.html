@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Soal Olimpiade Matematika SMP</title>
+    <style>
+        @media print {
+            .no-print { display: none; }
+            .page-break { page-break-after: always; }
+        }
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            background: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+        }
+        h3 {
+            color: #7f8c8d;
+            margin-top: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .kisi-kisi {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .kisi-kisi table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .kisi-kisi th, .kisi-kisi td {
+            border: 1px solid #dee2e6;
+            padding: 10px;
+            text-align: left;
+        }
+        .kisi-kisi th {
+            background: #e9ecef;
+            font-weight: bold;
+        }
+        .soal {
+            margin: 20px 0;
+            padding: 15px;
+            background: #fff;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+        }
+        .soal-header {
+            font-weight: bold;
+            color: #495057;
+            margin-bottom: 10px;
+        }
+        .pilihan {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        .pilihan div {
+            margin: 5px 0;
+        }
+        .kunci {
+            background: #d4edda;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+            border: 1px solid #c3e6cb;
+        }
+        .pembahasan {
+            background: #e8f4fd;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+            border: 1px solid #bee5eb;
+        }
+        .pembahasan-item {
+            margin: 15px 0;
+            padding: 15fascinating px;
+            background: white;
+            border-left: 3px solid #17a2b8;
+        }
+        .difficulty-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .sedang { background: #ffc107; color: white; }
+        .sukar { background: #fd7e14; color: white; }
+        .sangat-sukar { background: #dc3545; color: white; }
+        .formula {
+            font-family: 'Courier New', monospace;
+            background: #f8f9fa;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>PAKET SOAL OLIMPIADE MATEMATIKA SMP</h1>
+            <p><strong>Jumlah Soal:</strong> 40 Soal Pilihan Ganda</p>
+            <p><strong>Waktu:</strong> 120 Menit</p>
+            <p><strong>Tahun:</strong> 2025</p>
+        </div>
+
+        <h2>A. KISI-KISI SOAL</h2>
+        <div class="kisi-kisi">
+            <table>
+                <thead>
+                    <tr>
+                        <th width="10%">No. Soal</th>
+                        <th width="25%">Kompetensi</th>
+                        <th width="35%">Indikator</th>
+                        <th width="15%">Tingkat</th>
+                        <th width="15%">Ranah</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1-5</td>
+                        <td>Bilangan dan Operasinya</td>
+                        <td>Menyelesaikan operasi bilangan bulat, pecahan, dan desimal</td>
+                        <td>Sedang</td>
+                        <td>C3</td>
+                    </tr>
+                    <tr>
+                        <td>6-10</td>
+                        <td>Aljabar</td>
+                        <td>Menyelesaikan persamaan dan pertidaksamaan linear</td>
+                        <td>Sedang</td>
+                        <td>C3</td>
+                    </tr>
+                    <tr>
+                        <td>11-15</td>
+                        <td>Geometri</td>
+                        <td>Menghitung luas dan keliling bangun datar</td>
+                        <td>Sedang</td>
+                        <td>C3</td>
+                    </tr>
+                    <tr>
+                        <td>16-20</td>
+                        <td>Teori Bilangan</td>
+                        <td>Menentukan FPB, KPK, dan sifat keterbagian</td>
+                        <td>Sukar</td>
+                        <td>C4</td>
+                    </tr>
+                    <tr>
+                        <td>21-25</td>
+                        <td>Kombinatorika</td>
+                        <td>Menyelesaikan masalah permutasi dan kombinasi sederhana</td>
+                        <td>Sukar</td>
+                        <td>C4</td>
+                    </tr>
+                    <tr>
+                        <td>26-30</td>
+                        <td>Logika Matematika</td>
+                        <td>Menyelesaikan masalah dengan penalaran logis</td>
+                        <td>Sukar</td>
+                        <td>C4</td>
+                    </tr>
+                    <tr>
+                        <td>31-35</td>
+                        <td>Fungsi dan Grafik</td>
+                        <td>Menganalisis fungsi dan interpretasi grafik</td>
+                        <td>Sangat Sukar</td>
+                        <td>C5</td>
+                    </tr>
+                    <tr>
+                        <td>36-40</td>
+                        <td>Problem Solving</td>
+                        <td>Menyelesaikan masalah non-rutin dan olimpiade</td>
+                        <td>Sangat Sukar</td>
+                        <td>C6</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>B. SOAL-SOAL</h2>
+        
+        <!-- SOAL TINGKAT SEDANG (1-15) -->
+        <h3>Tingkat Sedang (Soal 1-15)</h3>
+        
+        <div class="soal">
+            <div class="soal-header">1. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Hasil dari <span class="formula">2³ × 5² - 3² × 4</span> adalah...
+            <div class="pilihan">
+                <div>A. 164</div>
+                <div>B. 174</div>
+                <div>C. 184</div>
+                <div>D. 194</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">2. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Jika <span class="formula">3/4 + 2/3 - 5/6</span> = <span class="formula">n/12</span>, maka nilai n adalah...
+            <div class="pilihan">
+                <div>A. 5</div>
+                <div>B. 6</div>
+                <div>C. 7</div>
+                <div>D. 8</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">3. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Nilai dari <span class="formula">0,125 × 80 + 2,5 × 12</span> adalah...
+            <div class="pilihan">
+                <div>A. 30</div>
+                <div>B. 35</div>
+                <div>C. 40</div>
+                <div>D. 45</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">4. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Bilangan 2025 jika dinyatakan sebagai hasil kali bilangan prima adalah...
+            <div class="pilihan">
+                <div>A. 3² × 5² × 7</div>
+                <div>B. 3 × 5² × 27</div>
+                <div>C. 3⁴ × 5²</div>
+                <div>D. 3⁴ × 25</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">5. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Hasil dari <span class="formula">√144 + ∛125 - √81</span> adalah...
+            <div class="pilihan">
+                <div>A. 6</div>
+                <div>B. 7</div>
+                <div>C. 8</div>
+                <div>D. 9</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">6. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Jika 3x - 7 = 2x + 5, maka nilai dari 5x - 3 adalah...
+            <div class="pilihan">
+                <div>A. 47</div>
+                <div>B. 52</div>
+                <div>C. 57</div>
+                <div>D. 62</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">7. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Himpunan penyelesaian dari pertidaksamaan <span class="formula">2x - 3 < 5x + 6</span> adalah...
+            <div class="pilihan">
+                <div>A. x > -3</div>
+                <div>B. x > 3</div>
+                <div>C. x < -3</div>
+                <div>D. x < 3</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">8. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Jika <span class="formula">(x + 3)(x - 2) = x² + ax + b</span>, maka nilai a + b adalah...
+            <div class="pilihan">
+                <div>A. -7</div>
+                <div>B. -5</div>
+                <div>C. 5</div>
+                <div>D. 7</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">9. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Nilai x yang memenuhi persamaan <span class="formula">2(x - 3) + 3(x + 2) = 25</span> adalah...
+            <div class="pilihan">
+                <div>A. 3</div>
+                <div>B. 4</div>
+                <div>C. 5</div>
+                <div>D. 6</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">10. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Jika <span class="formula">x : y = 3 : 4</span> dan <span class="formula">y : z = 6 : 5</span>, maka <span class="formula">x : z</span> adalah...
+            <div class="pilihan">
+                <div>A. 9 : 10</div>
+                <div>B. 10 : 9</div>
+                <div>C. 8 : 10</div>
+                <div>D. 10 : 8</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">11. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Luas segitiga dengan panjang sisi 5 cm, 12 cm, dan 13 cm adalah...
+            <div class="pilihan">
+                <div>A. 20 cm²</div>
+                <div>B. 25 cm²</div>
+                <div>C. 30 cm²</div>
+                <div>D. 35 cm²</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">12. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Keliling sebuah persegi panjang adalah 36 cm. Jika panjangnya 3 cm lebih dari lebarnya, maka luas persegi panjang tersebut adalah...
+            <div class="pilihan">
+                <div>A. 72 cm²</div>
+                <div>B. 75,25 cm²</div>
+                <div>C. 78,75 cm²</div>
+                <div>D. 81 cm²</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">13. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Dalam sebuah lingkaran dengan jari-jari 7 cm, panjang busur yang menghadap sudut pusat 120° adalah... (π = 22/7)
+            <div class="pilihan">
+                <div>A. 14⅔ cm</div>
+                <div>B. 15⅓ cm</div>
+                <div>C. 16⅔ cm</div>
+                <div>D. 17⅓ cm</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">14. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Diagonal-diagonal belah ketupat adalah 16 cm dan 12 cm. Keliling belah ketupat tersebut adalah...
+            <div class="pilihan">
+                <div>A. 36 cm</div>
+                <div>B. 38 cm</div>
+                <div>C. 40 cm</div>
+                <div>D. 42 cm</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">15. <span class="difficulty-badge sedang">SEDANG</span></div>
+            Sebuah trapesium memiliki sisi sejajar 8 cm dan 12 cm, serta tinggi 5 cm. Luas trapesium tersebut adalah...
+            <div class="pilihan">
+                <div>A. 40 cm²</div>
+                <div>B. 45 cm²</div>
+                <div>C. 50 cm²</div>
+                <div>D. 55 cm²</div>
+            </div>
+        </div>
+
+        <!-- SOAL TINGKAT SUKAR (16-30) -->
+        <h3>Tingkat Sukar (Soal 16-30)</h3>
+
+        <div class="soal">
+            <div class="soal-header">16. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Banyaknya bilangan bulat positif kurang dari 1000 yang habis dibagi 3 atau 5 adalah...
+            <div class="pilihan">
+                <div>A. 466</div>
+                <div>B. 467</div>
+                <div>C. 468</div>
+                <div>D. 469</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">17. <span class="difficulty-badge sukar">SUKAR</span></div>
+            FPB dari 2025 dan 1215 adalah...
+            <div class="pilihan">
+                <div>A. 81</div>
+                <div>B. 135</div>
+                <div>C. 225</div>
+                <div>D. 405</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">18. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Sisa pembagian 2^100 oleh 7 adalah...
+            <div class="pilihan">
+                <div>A. 1</div>
+                <div>B. 2</div>
+                <div>C. 4</div>
+                <div>D. 6</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">19. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Bilangan bulat positif terkecil yang bersisa 3 jika dibagi 5, bersisa 4 jika dibagi 7, dan bersisa 5 jika dibagi 9 adalah...
+            <div class="pilihan">
+                <div>A. 158</div>
+                <div>B. 203</div>
+                <div>C. 248</div>
+                <div>D. 293</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">20. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Jumlah semua pembagi positif dari 360 adalah...
+            <div class="pilihan">
+                <div>A. 1080</div>
+                <div>B. 1140</div>
+                <div>C. 1170</div>
+                <div>D. 1200</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">21. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Banyaknya cara menyusun kata "MATEMATIKA" adalah...
+            <div class="pilihan">
+                <div>A. 151.200</div>
+                <div>B. 302.400</div>
+                <div>C. 453.600</div>
+                <div>D. 604.800</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">22. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Dari 10 orang akan dipilih 3 orang untuk menjadi ketua, sekretaris, dan bendahara. Banyaknya cara pemilihan adalah...
+            <div class="pilihan">
+                <div>A. 120</div>
+                <div>B. 360</div>
+                <div>C. 720</div>
+                <div>D. 1080</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">23. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Pada sebuah papan catur 8×8, berapa banyak persegi berukuran 3×3 yang dapat dibentuk?
+            <div class="pilihan">
+                <div>A. 25</div>
+                <div>B. 36</div>
+                <div>C. 49</div>
+                <div>D. 64</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">24. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Banyaknya bilangan 4 digit yang dapat dibentuk dari angka 0, 1, 2, 3, 4, 5 tanpa pengulangan adalah...
+            <div class="pilihan">
+                <div>A. 180</div>
+                <div>B. 240</div>
+                <div>C. 300</div>
+                <div>D. 360</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">25. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Dari 7 bola merah dan 5 bola putih, akan diambil 4 bola. Peluang terambil tepat 2 bola merah adalah...
+            <div class="pilihan">
+                <div>A. 14/33</div>
+                <div>B. 15/33</div>
+                <div>C. 16/33</div>
+                <div>D. 17/33</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">26. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Dalam suatu kelas terdapat 40 siswa. 25 siswa gemar matematika, 20 siswa gemar fisika, dan 5 siswa tidak gemar keduanya. Banyak siswa yang gemar kedua pelajaran tersebut adalah...
+            <div class="pilihan">
+                <div>A. 8</div>
+                <div>B. 10</div>
+                <div>C. 12</div>
+                <div>D. 15</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">27. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Lima orang duduk melingkar. Jika A dan B harus duduk berdampingan, maka banyak cara duduk yang mungkin adalah...
+            <div class="pilihan">
+                <div>A. 12</div>
+                <div>B. 24</div>
+                <div>C. 36</div>
+                <div>D. 48</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">28. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Jika p → q bernilai salah dan q → r bernilai benar, maka pernyataan yang pasti benar adalah...
+            <div class="pilihan">
+                <div>A. p benar dan r salah</div>
+                <div>B. p benar dan r benar</div>
+                <div>C. p salah dan r salah</div>
+                <div>D. p benar dan q salah</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">29. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Dalam suatu turnamen, setiap tim bertanding tepat sekali dengan tim lain. Jika terdapat 45 pertandingan, maka banyak tim yang ikut adalah...
+            <div class="pilihan">
+                <div>A. 8</div>
+                <div>B. 9</div>
+                <div>C. 10</div>
+                <div>D. 11</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">30. <span class="difficulty-badge sukar">SUKAR</span></div>
+            Nilai x yang memenuhi persamaan <span class="formula">|2x - 3| + |x + 1| = 7</span> adalah...
+            <div class="pilihan">
+                <div>A. x = -3 atau x = 3</div>
+                <div>B. x = -2 atau x = 3</div>
+                <div>C. x = -3 atau x = 2</div>
+                <div>D. x = -11/3 atau x = 3</div>
+            </div>
+        </div>
+
+        <!-- SOAL TINGKAT SANGAT SUKAR (31-40) -->
+        <h3>Tingkat Sangat Sukar (Soal 31-40)</h3>
+
+        <div class="soal">
+            <div class="soal-header">31. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Jika f(x) = 2x + 3 dan g(x) = x² - 1, maka nilai dari (f ∘ g)(2) - (g ∘ f)(1) adalah...
+            <div class="pilihan">
+                <div>A. -40</div>
+                <div>B. -38</div>
+                <div>C. -36</div>
+                <div>D. -34</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">32. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Grafik fungsi y = |x - 2| + |x + 3| memiliki nilai minimum pada x = ...
+            <div class="pilihan">
+                <div>A. -3 ≤ x ≤ 2</div>
+                <div>B. x = -0,5</div>
+                <div>C. x = 2</div>
+                <div>D. x = -3</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">33. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Diketahui barisan: 1, 1, 2, 3, 5, 8, 13, ... Suku ke-15 dari barisan tersebut adalah...
+            <div class="pilihan">
+                <div>A. 377</div>
+                <div>B. 487</div>
+                <div>C. 597</div>
+                <div>D. 610</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">34. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Jika <span class="formula">x² + y² = 25</span> dan <span class="formula">xy = 12</span>, maka nilai dari <span class="formula">x⁴ + y⁴</span> adalah...
+            <div class="pilihan">
+                <div>A. 337</div>
+                <div>B. 433</div>
+                <div>C. 529</div>
+                <div>D. 625</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">35. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Pada segitiga ABC, titik D terletak pada AC sehingga BD membagi segitiga menjadi dua bagian dengan luas sama. Jika AD = 3 dan DC = 4, maka perbandingan AB : BC adalah...
+            <div class="pilihan">
+                <div>A. 3 : 4</div>
+                <div>B. √21 : 4</div>
+                <div>C. √21 : √28</div>
+                <div>D. 3 : √28</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">36. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Berapa banyak bilangan bulat positif n ≤ 100 sehingga n³ + 100 habis dibagi n + 10?
+            <div class="pilihan">
+                <div>A. 8</div>
+                <div>B. 9</div>
+                <div>C. 10</div>
+                <div>D. 11</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">37. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Diketahui a, b, c adalah akar-akar persamaan x³ - 3x + 1 = 0. Nilai dari a⁴ + b⁴ + c⁴ adalah...
+            <div class="pilihan">
+                <div>A. 9</div>
+                <div>B. 11</div>
+                <div>C. 13</div>
+                <div>D. 15</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">38. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Dalam sebuah segitiga ABC, titik D terletak pada sisi BC sehingga BD : DC = 2 : 3. Jika luas segitiga ABD adalah 20 cm², maka luas segitiga ABC adalah...
+            <div class="pilihan">
+                <div>A. 45 cm²</div>
+                <div>B. 50 cm²</div>
+                <div>C. 55 cm²</div>
+                <div>D. 60 cm²</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">39. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Banyaknya pasangan bilangan bulat (x, y) yang memenuhi sistem persamaan:
+            <span class="formula">x² + y² = 25</span> dan <span class="formula">x + y = 7</span> adalah...
+            <div class="pilihan">
+                <div>A. 0</div>
+                <div>B. 1</div>
+                <div>C. 2</div>
+                <div>D. 4</div>
+            </div>
+        </div>
+
+        <div class="soal">
+            <div class="soal-header">40. <span class="difficulty-badge sangat-sukar">SANGAT SUKAR</span></div>
+            Diberikan fungsi f(x) = x² - 2x + 3 untuk x ≥ 1. Jika g(x) adalah invers dari f(x), maka nilai g(11) adalah...
+            <div class="pilihan">
+                <div>A. 3</div>
+                <div>B. 4</div>
+                <div>C. 5</div>
+                <div>D. 6</div>
+            </div>
+        </div>
